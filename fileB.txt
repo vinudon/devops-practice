@@ -1,1 +1,3 @@
 this is file B
+
+this is a change for feature branch
